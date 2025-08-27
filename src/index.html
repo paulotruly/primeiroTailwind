@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../dist/output.css">
+    <title>Primeiros passos com Tailwind CSS</title>
+</head>
+<body class="bg-gray-100 font-sans flex flex-col items-center justify-center min-h-screen">
+
+    <div class="max-w-6xl mx-auto p-8 space-y-8 font-sans">
+
+    <h1 class="text-4xl font-bold text-center text-gray-800 mb-8">
+        Documentação visual Tailwind CSS
+    </h1>
+
+    <!-- Tipografia -->
+     
+    <div class="bg-white p-6 rounded-xl shadow-lg space-y-4">
+        <h2 class="text-2xl font-semibold border-b pb-2 mb-4">Tipografia</h2>
+        <p class="text-gray-700">Define o estilo e tamanho do texto.</p>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">text-*</span>: tamanho do texto</p>
+        <p class="text-sm bg-gray-100 p-2 rounded">Ex: text-sm → pequeno</p>
+        <p class="text-base bg-gray-100 p-2 rounded">Ex: text-base → padrão</p>
+        <p class="text-xl bg-gray-100 p-2 rounded">Ex: text-xl → grande</p>
+        </div>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">font-*</span>: peso/família da fonte</p>
+        <p class="font-thin">Ex: font-thin</p>
+        <p class="font-light">Ex: font-light</p>
+        <p class="font-normal">Ex: font-normal</p>
+        <p class="font-bold">Ex: font-bold</p>
+        <p class="font-extrabold">Ex: font-extrabold</p>
+        </div>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">text-color</span>: cor do texto</p>
+        <p class="text-red-500">text-red-500</p>
+        <p class="text-green-600">text-green-600</p>
+        <p class="text-blue-700">text-blue-700</p>
+        </div>
+    </div>
+
+    <!-- Espaçamento -->
+    <div class="bg-white p-6 rounded-xl shadow-lg space-y-4">
+        <h2 class="text-2xl font-semibold border-b pb-2 mb-4">Espaçamento</h2>
+        <p class="text-gray-700">Define padding e margin.</p>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">p-*</span>: padding (interno)</p>
+        <div class="p-2 bg-blue-100 rounded">p-2</div>
+        <div class="p-4 bg-blue-200 rounded">p-4</div>
+        <div class="p-6 bg-blue-300 rounded">p-6</div>
+        </div>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">m-*</span>: margin (externo)</p>
+        <div class="m-2 bg-green-100 inline-block p-2 rounded">m-2</div>
+        <div class="m-4 bg-green-200 inline-block p-2 rounded">m-4</div>
+        <div class="m-6 bg-green-300 inline-block p-2 rounded">m-6</div>
+        </div>
+    </div>
+
+    <!-- Cores e fundo -->
+    <div class="bg-white p-6 rounded-xl shadow-lg space-y-4">
+        <h2 class="text-2xl font-semibold border-b pb-2 mb-4">Cores e Fundo</h2>
+        <p class="text-gray-700">Define cor de fundo, borda e sombra.</p>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">bg-*</span>: cor de fundo</p>
+        <div class="bg-red-200 text-red-800 p-2 rounded">bg-red-200</div>
+        <div class="bg-green-200 text-green-800 p-2 rounded">bg-green-200</div>
+        <div class="bg-blue-200 text-blue-800 p-2 rounded">bg-blue-200</div>
+        </div>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">border-*</span>: bordas</p>
+        <div class="border border-gray-400 p-2 rounded">border</div>
+        <div class="border-2 border-red-400 p-2 rounded">border-2</div>
+        <div class="border-t-4 border-blue-400 p-2 rounded">border-t-4</div>
+        </div>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">shadow-*</span>: sombra</p>
+        <div class="shadow-sm p-2 bg-gray-100 rounded">shadow-sm</div>
+        <div class="shadow p-2 bg-gray-100 rounded">shadow</div>
+        <div class="shadow-lg p-2 bg-gray-100 rounded">shadow-lg</div>
+        </div>
+    </div>
+
+    <!-- Flex e Grid -->
+    <div class="bg-white p-6 rounded-xl shadow-lg space-y-4">
+        <h2 class="text-2xl font-semibold border-b pb-2 mb-4">Flex & Grid</h2>
+        <p class="text-gray-700">Alinhamento e layout</p>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">flex</span>: container flex</p>
+        <div class="flex gap-2">
+            <div class="bg-blue-300 p-2 rounded">Item 1</div>
+            <div class="bg-blue-500 p-2 rounded">Item 2</div>
+            <div class="bg-blue-700 p-2 rounded">Item 3</div>
+        </div>
+        </div>
+
+        <div class="space-y-2">
+        <p><span class="font-bold">grid</span>: container grid</p>
+        <div class="grid grid-cols-3 gap-2">
+            <div class="bg-green-300 p-2 rounded">1</div>
+            <div class="bg-green-500 p-2 rounded">2</div>
+            <div class="bg-green-700 p-2 rounded">3</div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Hover & Transições -->
+    <div class="bg-white p-6 rounded-xl shadow-lg space-y-4">
+        <h2 class="text-2xl font-semibold border-b pb-2 mb-4">Hover & Transições</h2>
+        <p class="text-gray-700">Efeitos de interação</p>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 hover:scale-105 transition-all duration-300">
+        Hover aqui
+        </button>
+    </div>
+
+    </div>
+
+</body>
+</html>
